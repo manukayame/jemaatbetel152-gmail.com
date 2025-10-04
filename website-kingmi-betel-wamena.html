@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KINGMI Jemaat Betel Wamena - Gereja Kemah Injil</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c5282 0%, #3182ce 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: #1a365d;
+            padding: 1rem 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            margin: 0 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        nav a:hover {
+            background: #2c5282;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23e6fffa" width="1200" height="600"/><path fill="%23bee3f8" d="M0 300h1200v300H0z"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 4rem 0;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #3182ce;
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 0.5rem;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #2c5282;
+        }
+
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section:nth-child(even) {
+            background: #f7fafc;
+        }
+
+        .section h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #2d3748;
+            font-size: 2.2rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #2c5282;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .info-box {
+            background: #e6fffa;
+            padding: 2rem;
+            border-radius: 10px;
+            border-left: 5px solid #3182ce;
+            margin: 2rem 0;
+        }
+
+        .schedule {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin: 2rem 0;
+        }
+
+        .schedule h3 {
+            color: #2c5282;
+            margin-bottom: 1rem;
+        }
+
+        .schedule-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .schedule-item:last-child {
+            border-bottom: none;
+        }
+
+        footer {
+            background: #1a365d;
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .contact-item {
+            text-align: center;
+        }
+
+        .contact-item h4 {
+            color: #81e6d9;
+            margin-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .section h2 {
+                font-size: 1.8rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav li {
+                margin: 0.25rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>KINGMI Jemaat Betel Wamena</h1>
+                <p class="tagline">Gereja Kemah Injil di Tanah Papua</p>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#services">Pelayanan</a></li>
+                <li><a href="#events">Kegiatan</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Selamat Datang di Rumah Tuhan</h2>
+                <p>"Marilah kita masuk ke dalam Rumah TUHAN dengan sukacita dan memuji nama-Nya"</p>
+                <a href="#about" class="btn">Tentang Kami</a>
+                <a href="#events" class="btn">Kegiatan Minggu Ini</a>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>Tentang KINGMI Betel Wamena</h2>
+                <div class="info-box">
+                    <h3>Sejarah Singkat</h3>
+                    <p>Gereja Kemah Injil (KINGMI) Jemaat Betel Wamena memiliki sejarah yang mulia sejak masuknya Injil di Lembah Balim pada tanggal <strong>20 April 1954</strong>. Jemaat Betel resmi dikukuhkan pada <strong>25 Juli 1965</strong>, berkat jerih payah para pionir penginjil dari Suku Mee Paniai yang membawa pendidikan dan Injil ke wilayah pegunungan Papua.</p>
+                </div>
+
+                <div class="grid">
+                    <div class="card">
+                        <h3>Visi Kami</h3>
+                        <p>Menjadi gereja yang melayani dengan kasih, mengajar dengan kebenaran firman Tuhan, dan menjangkau jiwa-jiwa bagi Kerajaan Allah di Tanah Papua.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Misi Kami</h3>
+                        <p>Melaksanakan Amanat Agung Tuhan Yesus dengan memberitakan Injil, memuridkan jemaat, dan melayani masyarakat dengan kasih Kristus.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Nilai Kami</h3>
+                        <p>Berpegang teguh pada Alkitab sebagai firman Tuhan, hidup dalam kesatuan sebagai tubuh Kristus, dan melayani dengan rendah hati.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section">
+            <div class="container">
+                <h2>Jadwal Ibadah & Pelayanan</h2>
+                <div class="schedule">
+                    <h3>Jadwal Rutin Minggu</h3>
+                    <div class="schedule-item">
+                        <div>
+                            <strong>Ibadah Umum</strong>
+                            <br><small>Minggu pagi untuk seluruh jemaat</small>
+                        </div>
+                        <div>
+                            <strong>09:00 - 11:00 WIT</strong>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div>
+                            <strong>Sekolah Minggu</strong>
+                            <br><small>Pembinaan anak-anak dan remaja</small>
+                        </div>
+                        <div>
+                            <strong>09:00 - 10:30 WIT</strong>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <div>
+                            <strong>Persekutuan Pemuda</strong>
+                            <br><small>Setiap Sabtu sore</small>
+                        </div>
+                        <div>
+                            <strong>16:00 - 18:00 WIT</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid">
+                    <div class="card">
+                        <h3>Pelayanan Pastoral</h3>
+                        <p>Konseling, kunjungan rumah, dan pembinaan rohani untuk jemaat yang membutuhkan dukungan spiritual.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Pendidikan Kristen</h3>
+                        <p>Sekolah Minggu, kelas katekisasi, dan pembinaan warga gereja baru dalam pertumbuhan iman.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Pelayanan Sosial</h3>
+                        <p>Membantu masyarakat sekitar melalui program kesehatan, pendidikan, dan bantuan sosial lainnya.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="events" class="section">
+            <div class="container">
+                <h2>Kegiatan & Pengumuman</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Perayaan HUT Jemaat</h3>
+                        <p>Setiap tanggal 25 Juli, kami merayakan HUT Jemaat Betel dengan syukuran dan refleksi perjalanan iman bersama.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Konferensi Tahunan</h3>
+                        <p>Pertemuan rutin tingkat Klasis dan Sinode untuk evaluasi pelayanan dan perencanaan ke depan.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Kegiatan Mingguan</h3>
+                        <p>Doa tengah minggu, persekutuan kelompok kecil, dan kunjungan pastoral kepada jemaat.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h4>Alamat</h4>
+                    <p>Wamena, Kabupaten Jayawijaya<br>Papua Pegunungan, Indonesia</p>
+                </div>
+                <div class="contact-item">
+                    <h4>Kontak</h4>
+                    <p>Telp: (0969) XXX-XXXX<br>Email: kingmibetel@email.com</p>
+                </div>
+                <div class="contact-item">
+                    <h4>Jam Kantor</h4>
+                    <p>Senin - Jumat: 08:00 - 16:00 WIT<br>Sabtu: 08:00 - 12:00 WIT</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #2c5282;">
+                <p>&copy; 2025 KINGMI Jemaat Betel Wamena. Gereja Kemah Injil di Tanah Papua.</p>
+                <p style="margin-top: 0.5rem; opacity: 0.8;">
+                    "Dan Injil Kerajaan ini akan diberitakan di seluruh dunia menjadi kesaksian bagi semua bangsa" - Matius 24:14
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple smooth scrolling for navigation links
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Highlight current section in navigation
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section[id]');
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('nav a').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
